@@ -32,29 +32,28 @@ In the simplified bipartite picture, a quantum system is divided into two subsys
 
 For a globally pure quantum state, the entanglement entropies of the two complementary subsystems are equal:
 
-\[
+$$
 S(R)=S(B)
-\]
-
+$$
 The von Neumann entropy is defined as:
 
-\[
+$$
 S(\rho_R)=-\operatorname{Tr}(\rho_R\log_2\rho_R)
-\]
+$$
 
 where:
 
-- \(\rho_R\) is the reduced density matrix of subsystem R.
-- \(\operatorname{Tr}\) denotes the matrix trace.
+-$ rho_R$ is the reduced density matrix of subsystem R.
+- $operatorname{Tr}$ denotes the matrix trace.
 - The logarithm is taken in base 2, so entropy is measured in bits.
 
 The reduced density matrix is obtained by taking the partial trace over subsystem B:
 
-\[
+$$
 \rho_R=\operatorname{Tr}_B(|\psi\rangle\langle\psi|)
-\]
+$$
 
-where \(|\psi\rangle\) is the global pure state.
+where $psi\rangle$ is the global pure state.
 
 ### 2.2 Expected Entropy Behavior
 
