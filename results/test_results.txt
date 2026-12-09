@@ -1,0 +1,14 @@
+test_all_requested_system_sizes_are_returned (test_compare_system_sizes.TestSystemSizeComparison.test_all_requested_system_sizes_are_returned) ... ok
+test_entropy_arrays_have_correct_length (test_compare_system_sizes.TestSystemSizeComparison.test_entropy_arrays_have_correct_length) ... ok
+test_entropy_at_empty_and_full_subsystems_is_zero (test_compare_system_sizes.TestSystemSizeComparison.test_entropy_at_empty_and_full_subsystems_is_zero) ... ok
+test_entropy_values_are_finite_and_nonnegative (test_compare_system_sizes.TestSystemSizeComparison.test_entropy_values_are_finite_and_nonnegative) ... ok
+test_simulation_is_reproducible (test_compare_system_sizes.TestSystemSizeComparison.test_simulation_is_reproducible) ... ok
+test_bell_pair_has_one_bit_entropy (test_page_curve.TestPageCurve.test_bell_pair_has_one_bit_entropy) ... ok
+test_empty_and_full_subsystems_have_zero_entropy (test_page_curve.TestPageCurve.test_empty_and_full_subsystems_have_zero_entropy) ... ok
+test_random_state_is_normalized (test_page_curve.TestPageCurve.test_random_state_is_normalized) ... ok
+test_simulation_is_reproducible (test_page_curve.TestPageCurve.test_simulation_is_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.306s
+
+OK
