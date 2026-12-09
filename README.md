@@ -4,8 +4,6 @@ A computational exploration of the Page curve using random pure quantum states a
 
 This project investigates how the von Neumann entropy of a subsystem changes as the subsystem size increases. It uses numerical simulations of Haar-random pure quantum states to reproduce key qualitative features associated with the Page curve.
 
-**Repository:** [Page-Curve-Black-Hole-Information](https://github.com/Moalhusseini/Page-Curve-Black-Hole-Information)
-
 ---
 
 ## 1. Research Objective
